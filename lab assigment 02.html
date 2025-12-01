@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Music Web Layout</title>
+<style>
+    body{
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        text-align: center;
+        background: #fff;
+    }
+    h2{
+        color: #c45a42;
+        margin-top: 40px;
+    }
+
+    /* Features Section */
+    .features{
+        display: flex;
+        justify-content: center;
+        gap: 50px;
+        margin: 30px 0;
+    }
+    .feature-item{
+        text-align: center;
+    }
+    .feature-item img{
+        width: 50px;
+        height: 50px;
+    }
+    .feature-item p{
+        margin-top: 10px;
+        font-size: 14px;
+    }
+
+    /* Guests Section */
+    .guests{
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+        padding: 30px;
+    }
+    .guest-card{
+        width: 200px;
+        background: white;
+        padding: 15px;
+        box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+        border-radius: 5px;
+    }
+    .guest-card img{
+        width: 100%;
+        border-radius: 50%;
+        height: 120px;
+        object-fit: cover;
+    }
+    .guest-card button{
+        background: #c45a42;
+        color: white;
+        border: none;
+        padding: 8px 10px;
+        cursor: pointer;
+        border-radius: 3px;
+        margin-top: 10px;
+    }
+
+    /* Products Section */
+    .products{
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 15px;
+        padding: 30px;
+    }
+    .products img{
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+    }
+    .product-title{
+        font-size: 14px;
+        margin-top: 5px;
+    }
+
+    @media(max-width:768px){
+        .features, .guests{
+            flex-direction: column;
+            align-items: center;
+        }
+        .products{
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+</style>
+</head>
+<body>
+
+<!-- Title -->
+<h2>Get ready for seamless online music</h2>
+
+<!-- Features -->
+<div class="features">
+    <div class="feature-item">
+        <img src="https://img.icons8.com/fluency/48/download.png" alt="">
+        <p><b>Offline mode</b><br>Save and listen anywhere</p>
+    </div>
+    <div class="feature-item">
+        <img src="https://img.icons8.com/fluency/48/high-volume.png" alt="">
+        <p><b>High quality audio</b><br>Enjoy full sound</p>
+    </div>
+    <div class="feature-item">
+        <img src="https://img.icons8.com/fluency/48/no-advertising.png" alt="">
+        <p><b>No ads</b><br>Enjoy nonstop music</p>
+    </div>
+    <div class="feature-item">
+        <img src="https://img.icons8.com/fluency/48/next.png" alt="">
+        <p><b>Unlimited skips</b><br>Just skip</p>
+    </div>
+</div>
+
+<!-- Guests Section -->
+<h2>Featured Guests</h2>
+<div class="guests">
+    <div class="guest-card">
+        <img src="https://randomuser.me/api/portraits/women/1.jpg" alt="">
+        <h4>Megan Smith</h4>
+        <p>Lorem ipsum dolor sit amet.</p>
+        <button>Register</button>
+    </div>
+    <div class="guest-card">
+        <img src="https://randomuser.me/api/portraits/women/2.jpg" alt="">
+        <h4>Brooke Kagle</h4>
+        <p>Lorem ipsum dolor sit amet.</p>
+        <button>Register</button>
+    </div>
+    <div class="guest-card">
+        <img src="https://randomuser.me/api/portraits/men/1.jpg" alt="">
+        <h4>Philip Martin</h4>
+        <p>Lorem ipsum dolor sit amet.</p>
+        <button>Register</button>
+    </div>
+</div>
+
+<!-- Products Section -->
+<h2>BUY WHAT’S NEW</h2>
+<div class="products">
+    <div>
+        <img src="https://images.unsplash.com/photo-1550684649-728d1fa93b6d" alt="">
+        <p class="product-title">Garage Band<br>Radio Station</p>
+    </div>
+    <div>
+        <img src="https://images.unsplash.com/photo-1581276879432-15a5081f194d" alt="">
+        <p class="product-title">Garage Band<br>Radio Station</p>
+    </div>
+    <div>
+        <img src="https://images.unsplash.com/photo-1497032628192-86f99bcd76bc" alt="">
+        <p class="product-title">Garage Band<br>Radio Station</p>
+    </div>
+    <div>
+        <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4" alt="">
+        <p class="product-title">Garage Band<br>Radio Station</p>
+    </div>
+</div>
+
+</body>
+</html>
